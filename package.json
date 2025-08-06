@@ -13,7 +13,7 @@
     "@react-native-community/async-storage": "^1.9.0",
     "@react-native-community/netinfo": "^5.7.0",
     "react": "16.11.0",
-    "react-native": "0.62.1",
+    "react-native": "0.80.2",
     "react-native-app-intro-slider": "^4.0.0",
     "react-native-gesture-handler": "^1.6.1",
     "react-native-google-places": "^3.1.2",
@@ -39,7 +39,7 @@
     "@babel/runtime": "^7.9.2",
     "@react-native-community/eslint-config": "^1.0.0",
     "babel-jest": "^25.2.6",
-    "eslint": "^6.8.0",
+    "eslint": "^9.32.0",
     "jest": "^25.2.7",
     "metro-react-native-babel-preset": "^0.59.0",
     "react-test-renderer": "16.11.0"
