@@ -13,7 +13,7 @@
     "@react-native-community/async-storage": "^1.9.0",
     "@react-native-community/netinfo": "^5.7.0",
     "react": "16.11.0",
-    "react-native": "0.62.1",
+    "react-native": "0.82.1",
     "react-native-app-intro-slider": "^4.0.0",
     "react-native-gesture-handler": "^1.6.1",
     "react-native-google-places": "^3.1.2",
